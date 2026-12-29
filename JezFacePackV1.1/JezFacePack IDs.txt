@@ -1,4 +1,4 @@
-JezFacePack V1 - Roblox image IDs
+JezFacePack V1.1 - Roblox image IDs
 
 EYES
 JezFacePack-EYES-1: rbxassetid://111495208037177
